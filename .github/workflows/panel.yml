@@ -1,0 +1,27 @@
+# Updates the dev panel every day with fresh GitHub data.
+# Add a secret named PANEL_TOKEN (a personal access token of your account, read-only) to count private work;
+# without it the workflow uses the default token and only sees public data.
+name: Update panel
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  panel:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python tools/panel.py config.json assets/panel
+        env:
+          GH_TOKEN: ${{ secrets.PANEL_TOKEN || secrets.GITHUB_TOKEN }}
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/panel-*.svg
+          git diff --cached --quiet || (git commit -m "chore: update panel" && git push)

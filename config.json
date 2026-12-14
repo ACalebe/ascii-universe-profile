@@ -1,0 +1,76 @@
+{
+  "universe": {
+    "character": "work/character",
+    "scenes": [
+      { "type": "genesis", "seconds": 6,
+        "caption": ["In the beginning, there was only a dark screen."] },
+      { "type": "browser", "seconds": 7,
+        "url": "https://my-first-site", "heading": "Hello, world!", "body": "my first website",
+        "caption": ["First came the tags.", "HTML and CSS gave shape to the screen."], "highlight": ["HTML", "CSS"] },
+      { "type": "planet", "seconds": 6, "letter": "W",
+        "caption": ["Then, the first worlds:", "WordPress websites."], "highlight": ["WordPress"] },
+      { "type": "bigtext", "seconds": 6, "text": "JS",
+        "caption": ["Then JavaScript arrived,", "and everything started to move."], "highlight": ["JavaScript"] },
+      { "type": "rocket", "seconds": 6,
+        "caption": ["Explore. Break. Fix.", "Learn a little more with every project."] },
+      { "type": "float", "seconds": 6,
+        "symbols": ["</>", "{ }", "[ ]", ";", "=>", "( )", "#", "&&", "::", "fn", "let", "<div>"],
+        "caption": ["With the arrival of LLMs,", "code got lighter."], "highlight": ["LLMs"] },
+      { "type": "gitlog", "seconds": 6,
+        "commits": [
+          ["*   ", "merge: v1.0 is live"],
+          ["|\\  ", ""],
+          ["| * ", "feat: dark mode"],
+          ["| * ", "fix: mobile menu"],
+          ["* | ", "feat: React + TypeScript components"],
+          ["|/  ", ""],
+          ["*   ", "feat: Python API"],
+          ["|\\  ", ""],
+          ["| * ", "feat: desktop app"],
+          ["| * ", "perf: core rewritten in Rust"],
+          ["|/  ", ""],
+          ["*   ", "init: first commit"]
+        ],
+        "caption": ["Then came the real mechanics:", "Git, React, TypeScript, Python, Rust."],
+        "highlight": ["Git", "React", "TypeScript", "Python", "Rust"] },
+      { "type": "ship", "seconds": 6,
+        "top": ["Python", "Postgres", "Redis"], "bottom": ["FastAPI", "Celery", "Node", "nginx"], "hull": "DOCKER",
+        "caption": ["Then the backstage: databases, queues and servers,", "all packed in Docker."], "highlight": ["Docker"] },
+      { "type": "galaxy", "seconds": 12,
+        "rings": [
+          ["HTML", "CSS", "JavaScript"],
+          ["TypeScript", "Python", "Rust", "SQL"],
+          ["React", "Next.js", "Tailwind", "Node.js", "FastAPI", "Git"],
+          ["Postgres", "Redis", "Docker", "Prisma", "Vite", "Three.js", "Vitest"],
+          ["Vercel", "Cloudflare", "nginx", "GitHub Actions", "LLMs", "ffmpeg", "Stripe", "Playwright", "WordPress"]
+        ],
+        "accent": ["Python", "TypeScript", "Rust", "React", "Docker", "Postgres"],
+        "caption": ["Today, it is a whole galaxy,", "and it keeps growing."] },
+      { "type": "outro", "seconds": 8,
+        "lines": ["From here on,", "I keep creating."], "signature": "— Your Name" }
+    ]
+  },
+  "panel": {
+    "login": "your-github-username",
+    "orgs": [],
+    "projects": [
+      { "title": "SaaS", "description": "what this project does, in one line", "tags": ["Python", "Next.js"] },
+      { "title": "Mobile", "description": "another thing you are building", "tags": ["Swift"] }
+    ],
+    "labels": {
+      "title": "dev panel",
+      "source": "GitHub data",
+      "date_format": "%Y-%m-%d",
+      "thousands": ",",
+      "contributions": "contributions in the last year",
+      "repositories": "repositories",
+      "streak": "days in a row",
+      "best_month": "in the best month ({month})",
+      "per_month": "contributions per month",
+      "languages": "languages · in how many projects",
+      "projects_count": "{n} projects",
+      "now": "what I am working on",
+      "months": ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"]
+    }
+  }
+}
